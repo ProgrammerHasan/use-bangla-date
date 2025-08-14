@@ -1,0 +1,15 @@
+{
+  "name": "use-bangla-date",
+  "version": "1.0.0",
+  "description": "Get current Bangla (Bengali) date as a hook or function",
+  "main": "index.js",
+  "keywords": [
+    "qwik",
+    "bangla",
+    "date",
+    "hook",
+    "bengali"
+  ],
+  "author": "ProgrammerHasan",
+  "license": "MIT"
+}
